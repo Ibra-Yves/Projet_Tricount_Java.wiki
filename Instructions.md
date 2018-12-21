@@ -8,7 +8,7 @@
 
 Créer un serveur "Tricount" sur Sybase12 avec les lignes : 
 
--n srvWeb "Votrechemin\Tricunt.db" 
+-n srvWeb "Votrechemin\Tricount.db" 
 
 -x tcpip(port=2638)
 
