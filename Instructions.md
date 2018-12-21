@@ -1,6 +1,6 @@
 # How to use Tricount ?
 
-## Step 1 
+## Step 1 :
 
  Télécharger les zip de l'exécutable, de la base de données
 
