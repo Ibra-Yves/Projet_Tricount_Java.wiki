@@ -20,7 +20,6 @@ Le but de ce projet est de développer un programme Java Gui qui aura les mêmes
 L’utilisateur devra créer son groupe de dépenses en entrant leurs données qui s’inscriront dans une base de données locale. A chaque dépense il lui sera demandé le montant de celle-ci, l’auteur de cette dépense et qui en profitent. Le programme effectuera alors les calculs pour répartir les coûts de manière équitable entre tous les membres du groupe de départ. Cette répartition sera visible par chaque utilisateur dans leur balance. Si leur balance à la fin de la période donnée est positive, d’autres membres du groupe lui devront de l’argent alors que si elle est négative cet utilisateur devra rembourser une certaine somme à un ou plusieurs des membres du groupe. Toutes les dépenses seront accessibles à tout moment par chaque utilisateur. Pour aller un peu plus loin que l’application originale nous voulions faire en sorte que chaque personne qui utilise l’application aie la capacité de choisir le mode de paiement sur lequel il s’attend à être remboursé (Paypal , Compte bancaire , carte de crédit) Une autre idée était de laisser la personne choisir la monnaie dans laquelle il/elle voudrait être remboursé dans le cas possible d’un groupe international.
 
 
-### Diagramme UML :
 
 
 
@@ -73,4 +72,4 @@ L’utilisation de base de données allié à l'utilisation d’un nouveau langa
 
 J’ai également beaucoup apprécié travailler avec cette équipe principalement grâce à l’ambiance qui régnait et qui nous poussait à chacuns trouver des solutions aux problèmes qui ont jalonnés l'exécution de ce projet.
 
-
+### Diagramme UML :
