@@ -2,13 +2,11 @@ QUIRYNEN Gilles
 VASE Rémy
 CONDE Ibrahima
 
-## # ### 2TL1		Ephec
+
+# Rapport du projet Tricount pour le cours de Développement informatique avancé : applications
 
 
-# ### # Rapport du projet Tricount pour le cours de Développement informatique avancé : applications
-
-
-### # Lien github :
+ ## Lien github :
 -Repository: https://github.com/Ibra-Yves/Projet_Tricount_Java
 
 -Wiki :	 https://github.com/Ibra-Yves/Projet_Tricount_Java/wiki
