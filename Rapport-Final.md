@@ -72,4 +72,9 @@ L’utilisation de base de données allié à l'utilisation d’un nouveau langa
 
 J’ai également beaucoup apprécié travailler avec cette équipe principalement grâce à l’ambiance qui régnait et qui nous poussait à chacuns trouver des solutions aux problèmes qui ont jalonnés l'exécution de ce projet.
 
-### Diagramme UML :
+### Diagramme UML:
+
+![alt tag](https://raw.githubusercontent.com/Ibra-Yves/Projet_Tricount_Java/master/UML/UML%201.png)
+       
+
+
