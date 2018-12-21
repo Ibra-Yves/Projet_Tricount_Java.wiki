@@ -55,7 +55,7 @@ Lors de la mise en place JDBC dans un premier temps nous avons rencontrés des d
 ### Conclusions individuelles :
 
 ### Rémy : 
-J’ai trouvé ce travail assez compliqué, il fallait faire pas mal de recherche sur internet car il était demandé plus de choses que ce que l’on a vu au cours. Il y a eu quelques problèmes de cohésion entre les trois membres du groupes et des avis divergents quant à la résolution de certains problèmes, malgré le manque de temps suite à un autre projet dans un autre cours et des conflits horaires à cause de cours de première à rattraper, nous avons su nous organiser afin de toujours travailler ensemble sur discord.
+J’ai trouvé ce travail assez compliqué, il fallait faire pas mal de recherches sur internet car il était demandé plus de choses que ce que l’on a vu au cours. Il y a eu quelques problèmes de cohésion entre les trois membres du groupes et des avis divergents quant à la résolution de certains problèmes, malgré le manque de temps suite à un autre projet dans un autre cours et des conflits horaires à cause de cours de première à rattraper, nous avons su nous organiser afin de toujours travailler ensemble sur discord.
 
 
 ### Ibrahima :
