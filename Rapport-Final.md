@@ -76,6 +76,8 @@ J’ai également beaucoup apprécié travailler avec cette équipe principaleme
 
 ![alt tag](https://raw.githubusercontent.com/Ibra-Yves/Projet_Tricount_Java/master/UML/UML%201.png)
 ![alt tag](https://raw.githubusercontent.com/Ibra-Yves/Projet_Tricount_Java/master/UML/UML%202.png)
+![alt tag](https://raw.githubusercontent.com/Ibra-Yves/Projet_Tricount_Java/master/UML/UML%203.png)
+
        
 
 
